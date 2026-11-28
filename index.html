@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confeitaria</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fffaff;
+    color: #795b86;
+}
+.pagina {
+    display: none;
+    min-width: 100vh;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.ativa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#inicio {
+    justify-content: center;
+    background: linear-gradient(135deg, #eee2f7, #fff, #e8d9f2);
+}
+
+.logo {
+    width: 230px;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 35px;
+}
+
+.botao {
+    width: 260px;
+    padding: 17px;
+    margin: 12px;
+    border: none;
+    border-radius: 30px;
+    background: #c9a9d9;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px #00000012;
+}
+
+.botao:hover {
+    background: #ae89c4;
+}
+
+h1 {
+    color: #a783bb;
+}
+
+h2 {
+    color: #a783bb;
+}
+
+.conteudo {
+    width: 100%;
+    max-width: 450px;
+    background: white;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+select, input, textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e2d0ed;
+    border-radius: 12px;
+    background: #fffaff;
+    color: #795b86;
+    font-size: 15px;
+}
+
+input[type="file"] {
+    font-size: 13px;
+}
+
+.voltar {
+    background: #dfc9eb;
+    margin-top: 25px;
+}
+
+.decoracao {
+    font-size: 25px;
+    margin: 10px;
+}
+</style>
+</head>
+
+<body>
+    
+    <!-- Pagina inicial-->
+
+    <section id="inicio" class="pagina ativa">
+
+        <img src="COLOCARMINHALOGO" class="logo" alt="Logo da confeitaria">
+
+        <button class="botao"
+        onclick="abrirPagina('catalogo')"></button>
+    </section>
+</body>
+</html>
